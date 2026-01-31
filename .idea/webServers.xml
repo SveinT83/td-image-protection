@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="d74648a7-946a-4660-8429-f7816224ad81" name="Dev" url="http://taskhub-wp.local">
+        <fileTransfer rootFolder="/var/Projects/wp/wp-content/plugins" accessType="SFTP" host="192.168.2.201" port="22" sshConfigId="cd2937b8-1a02-40bf-8708-e38875cdadd1" sshConfig="sveintore@192.168.2.201:22 agent" authAgent="true">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+    </option>
+  </component>
+</project>
